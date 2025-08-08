@@ -1,0 +1,8 @@
+org\example\webtraffic\repository\WebTrafficRepository.class
+org\example\webtraffic\model\WebTraffic$WebTrafficBuilder.class
+org\example\webtraffic\service\TrafficService.class
+org\example\webtraffic\controller\TrafficController.class
+org\example\webtraffic\model\WebTraffic.class
+org\example\webtraffic\service\ChartService.class
+org\example\webtraffic\dto\WebTrafficRequest.class
+org\example\webtraffic\WebtrafficApplication.class
